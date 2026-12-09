@@ -1,3 +1,12 @@
+<table>
+	<thead>
+    	<tr>
+      		<th style="text-align:center">English</th>
+      		<th style="text-align:center"><a href="README_ja.md">日本語</a></th>
+    	</tr>
+  	</thead>
+</table>
+
 # Revolution Idle ETP Optimizer
 
 A single-page tool for the Epsilon Tree in Revolution Idle. Pick a node, enter your total ETP and your Pent / Rank / Tier, and it finds the best split of levels along the path from that node back to ε. It also prints a checkpoint table with the best split at every N ETP. A Spark rarity section shows the drop chance of every rarity for a given Spark Luck. You can set an A node ratio (with one-click presets) to spread levels across several A nodes, even on different branches. You can enter your whole tree, and for any odd A node (A1, A3 … A15) give a target multiplier to get the cheapest build and the ETP it needs. Node levels can be rounded to a step (e.g. 10) for tidy builds. A Singularity tab works out how long atoms take to reach the next Singularity.
